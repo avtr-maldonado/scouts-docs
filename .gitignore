@@ -1,0 +1,4 @@
+entregable/
+*.zip
+__pycache__/
+*.png.tmp
